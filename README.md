@@ -21,6 +21,10 @@
   <img src="https://komarev.com/ghpvc/?username=mdtausif317&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mdtausif317/mdtausif317/main/assets/Senior%20Software%20Developer%20Portfolio%20Banner.png" width="100%" alt="Senior Software Developer Portfolio Banner"/>
+</p>
+
 ---
 
 ## 💫 About Me
